@@ -1,6 +1,6 @@
 _### Welcome to the SEO wiki!_
 
-The most effective [search engine optimization (SEO)](https://www.innovaxisinc.com/b2b-marketing-services/seo) implementation starts by researching what people actually search for (keyword phrases) when they are somewhere in the buying process. SEO can dramatically increase keyword rankings, organic search traffic, demand capture, and customer acquisition – espcially when implemented by a partner that understands your business.
+The most effective [B2B search engine optimization (SEO)](https://www.innovaxisinc.com/b2b-marketing-services/seo) implementation starts by researching what people actually search for (keyword phrases) when they are somewhere in the buying process. SEO can dramatically increase keyword rankings, organic search traffic, demand capture, and customer acquisition – espcially when implemented by a partner that understands your business.
 
 Experience with both forms of SEO is crucial for maximum search engine rankings on Google, Bing and other search engines – and generating sustainable, double-digit revenue growth.
 
